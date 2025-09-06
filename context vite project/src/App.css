@@ -1,0 +1,26 @@
+.family{
+  display: flex;
+  justify-content: flex-start;
+  margin: 1rem;
+}
+
+.parent{
+  border: 5px solid #008;
+  padding: 0.5rem;
+}
+
+.children{
+  border: 3px solid orange;
+  padding: 0.5rem 0 0 1rem;
+}
+.gson{
+  border: 2px solid blue;
+  padding: 0.5rem 0 0 1rem;
+  margin: 0.2rem;
+}
+.gdaughter{
+  border:2px solid rgb(127, 112, 88);
+  padding: 0.5rem 0 0 1rem;
+  margin: 0.2rem;
+
+}
